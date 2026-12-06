@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #263b65;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.balance-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.card {
+    background: #f0f4ff;
+    padding: 20px 12px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card h3 {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    color: #263b65;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px 18px;
+    background: #315cbd;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+button:hover {
+    background: #1e4295;
+}
+
+.expense-section {
+    margin-bottom: 30px;
+}
+
+.expense-section h2,
+.list-section h2 {
+    color: #263b65;
+    margin-bottom: 15px;
+}
+
+#add-btn {
+    width: 100%;
+}
+
+.list-section ul {
+    list-style: none;
+}
+
+.list-section li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background: #f5f7fb;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+}
+
+.expense-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.expense-info span {
+    display: block;
+    font-weight: bold;
+    color: #333;
+}
+
+.expense-info small {
+    color: #777;
+}
+
+.expense-amount {
+    color: #d93636;
+    font-weight: bold;
+}
+
+.delete-btn {
+    background: #e04444;
+    padding: 8px 12px;
+    margin: 0;
+}
+
+.delete-btn:hover {
+    background: #b82020;
+}
+
+#empty-message {
+    color: #888;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .balance-section {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

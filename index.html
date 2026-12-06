@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>💰 My Expense Tracker</h1>
+            <p>Manage your money smartly!</p>
+        </header>
+
+        <section class="balance-section">
+
+            <div class="card">
+                <h3>Starting Balance (₹)</h3>
+                <input type="number" id="starting-balance"
+                       placeholder="Enter your balance" min="0">
+                <button id="save-balance">Set Balance</button>
+            </div>
+
+            <div class="card">
+                <h3>Total Balance</h3>
+                <h2 id="balance">₹0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <h2 id="total-expenses">₹0</h2>
+            </div>
+
+        </section>
+
+        <section class="expense-section">
+            <h2>Add New Expense</h2>
+
+            <input type="text" id="expense-name"
+                   placeholder="Enter expense name">
+
+            <input type="number" id="expense-amount"
+                   placeholder="Enter amount (₹)" min="0" step="0.01">
+
+            <button id="add-btn">+ Add Expense</button>
+        </section>
+
+        <section class="list-section">
+            <h2>Recent Expenses</h2>
+
+            <ul id="expense-list"></ul>
+
+            <p id="empty-message">No expenses added yet.</p>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
